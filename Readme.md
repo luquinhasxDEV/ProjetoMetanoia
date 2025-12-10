@@ -52,4 +52,4 @@ O fluxo de trabalho principal do projeto envolve:
 
 ---
 
-Desenvolvido por 🧑‍💻 **JOÃO VITOR MACIEL LIMA**
+Desenvolvido por 🧑‍💻 **LUCAS SANTOS OLIVEIRA**

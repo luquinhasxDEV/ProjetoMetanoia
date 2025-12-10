@@ -5,7 +5,7 @@ using System.Diagnostics; // Adicionar para usar Process
 
 string mensagem = "ATENÇÃO USUÁRIO";
 string modeloEntradaPlanilha = args.Length > 0 ? args[0] : "Modelo SESI.xlsx";
-string modeloSaidaPlanilha = args.Length > 1 ? args[1] : "C:/Users/Vitir/OneDrive/Documentos/metanoia/conversaoPlanilhaXML/ARQUIVO_CONVERTIDO.xml";
+string modeloSaidaPlanilha = args.Length > 1 ? args[1] : "C:/Área de Trabalho/metanoia/conversaoPlanilhaXML/ARQUIVO_CONVERTIDO.xml";
 
 Console.WriteLine("Escolha uma opção: \n");
 Console.WriteLine("1 - Listar dados da planilha Excel e gerar arquivo para MS Project");
